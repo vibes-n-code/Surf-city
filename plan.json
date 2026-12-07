@@ -111,7 +111,33 @@
    ]
   },
   {
+   "ph": "Ease back",
+   "note": "Swapped with the cutback week so the foot can settle. No workouts this week.",
+   "tue": [
+    4,
+    "Easy",
+    "Return run. Fine if the toe is ≤2/10 and not worse the next morning. Lace loosely over the sore spot."
+   ],
+   "thu": [
+    5,
+    "Easy",
+    "Add strides only if the foot was quiet after Tuesday"
+   ],
+   "fri": [
+    3,
+    "Easy",
+    "Skip if the foot is talking"
+   ],
+   "sat": [
+    8,
+    "Long run",
+    "Easy pace. Back to building next week."
+   ],
+   "cut": true
+  },
+  {
    "ph": "Build",
+   "cut": false,
    "note": "First marathon-pace work. It should feel controlled.",
    "tue": [
     6,
@@ -128,32 +154,9 @@
     "Easy"
    ],
    "sat": [
-    12,
+    10,
     "Long run",
-    "Easy pace"
-   ]
-  },
-  {
-   "ph": "Cutback",
-   "cut": true,
-   "note": "Lighter week so the first block sinks in.",
-   "tue": [
-    4,
-    "Easy + strides",
-    "6 × 20 sec strides"
-   ],
-   "thu": [
-    4,
-    "Easy"
-   ],
-   "fri": [
-    3,
-    "Easy"
-   ],
-   "sat": [
-    9,
-    "Long run",
-    "Easy pace"
+    "Easy pace. Bring one gel to practice."
    ]
   },
   {
