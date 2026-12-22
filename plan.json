@@ -161,16 +161,16 @@
   },
   {
    "ph": "Build",
-   "note": "From here on, Friday runs count. They keep the long run from carrying too much of the week. Fuel on every long run of 13+.",
+   "note": "Holiday travel week: long run Thu 12/24, travel Sat 12/26. No marathon-pace work this week.",
    "tue": [
     6,
     "Tempo",
-    "20 min continuous at tempo"
+    "~1.5 mi easy warm-up · 15–20 min at tempo (7:15–7:25 at sea level) · easy cool-down. Short on sleep? Cap it at 15 min."
    ],
    "thu": [
-    6,
-    "Marathon pace",
-    "4 mi at MP"
+    4,
+    "Easy",
+    "Optional shakeout after travel"
    ],
    "fri": [
     4,
@@ -180,7 +180,7 @@
    "sat": [
     13,
     "Long run",
-    "Easy pace. Practice fueling: a gel every 30–40 min."
+    "Easy pace at sea level (~8:45–9:15). Bring 3 gels and water."
    ],
    "friRequired": true
   },
